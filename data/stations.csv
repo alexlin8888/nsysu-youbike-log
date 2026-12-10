@@ -1053,6 +1053,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501210145,國光高中,Guoguang Senior High School,楠梓區,22.708436,120.306234,40,9930,0
 501210146,右昌教會,Youchang Church,楠梓區,22.725737,120.292557,20,11285,0
 501210148,三山街69巷口,"Ln. 69, Sanshan St",楠梓區,22.711640,120.286140,21,9608,0
+501210149,廣昌久昌街23巷口,"Guangchang & Ln. 23, Jiouchang St",楠梓區,22.708678,120.283520,25,9230,0
 501211001,高雄科技大學旗津校區,NKUST Cijin Campus,旗津區,22.608250,120.272260,38,2220,1
 501211002,高雄市立旗津醫院(旗港路),Kaohsiung Municipal Cijin Hospital (Qigang Rd.),旗津區,22.590140,120.285190,15,4586,1
 501211003,中洲渡輪船站,Chungjon Ferry Station,旗津區,22.575610,120.298970,10,6681,0
@@ -1066,6 +1067,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501211011,旗津燈塔停車場,Qijin Lighthouse Parking Lot,旗津區,22.614851,120.267375,30,1394,1
 501211012,中洲三復興三路口(西北側),Zhongzhou 3rd & Fuxing 3rd Rd. (NW corner),旗津區,22.603547,120.275354,18,2817,1
 501211014,旗后山腳,Foot of Qihou Mountain,旗津區,22.612236,120.265229,24,1676,1
+501211015,踩風大道兒童遊戲場,Caifeng Blvd. Children's Playground,旗津區,22.604911,120.272304,17,2578,1
 501212001,宏平大鵬路口,Hongping Dapeng Rd. Intersection,小港區,22.569760,120.357990,16,11424,0
 501212002,捷運小港站(2號出口),KRT Siaogang Sta. (Exit 2),小港區,22.564130,120.354600,14,11508,0
 501212003,捷運小港站(1號出口),KRT Siaogang Sta. (Exit 1),小港區,22.563800,120.354610,15,11532,0
