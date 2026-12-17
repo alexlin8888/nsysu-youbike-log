@@ -126,6 +126,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501202096,苓南前苓安路口,Lingnan Ling'an Rd.,苓雅區,22.613084,120.293545,15,3257,1
 501202097,四維光華一路口,Siwei Guanghua 1st Rd.,苓雅區,22.621090,120.316331,16,5232,0
 501202098,武廟建國一路口231巷口,"Entrance to Lane 231, Jianguo 1st Road, Wumiao",苓雅區,22.632503,120.321586,19,5755,0
+501202100,四維一德安街口,Siwei 1st Rd. & Dean St. Intersection,苓雅區,22.624345,120.325265,21,6112,0
 501202101,和平二和平二路328巷,Heping 2nd Rd. & Ln. 328,苓雅區,22.616283,120.322702,20,5968,0
 501203001,建國同愛街口西北側,Jianguo Tong'ai St. Intersection (Northwest),三民區,22.637910,120.300470,20,3749,1
 501203002,市立高雄高級中學,Kaohsiung Municipal Senior High School,三民區,22.637980,120.297500,22,3463,1
@@ -676,6 +677,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501207146,南屏南屏路249巷口,"Lane 249, Nanping Road, Nanping",左營區,22.669643,120.299009,15,5812,0
 501207148,新庄仔路73巷口,Xinzhuangzi Rd. Ln. 73,左營區,22.673556,120.300573,16,6260,0
 501207149,海軍眷村緯六路,Weiliu Rd. (Military Veterans Village),左營區,22.697468,120.291002,40,8220,0
+501207150,原生植物園(重光路),Native Botanical Garden (Chongguang Rd.),左營區,22.681151,120.302184,23,7057,0
 501208001,時代大道中華路口(西北側),Shihdai Zhonghua Rd. Intersection (Northwest),前鎮區,22.596750,120.308250,34,5525,0
 501208002,捷運凱旋站(3號出口),KRT Kaisyuan Sta. (Exit 3),前鎮區,22.597600,120.314180,30,5964,0
 501208003,捷運凱旋站(2號出口),KRT Kaisyuan Sta. (Exit 2),前鎮區,22.596730,120.315700,24,6147,0
@@ -1347,6 +1349,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501218030,大華公園,Dahua Park,鳥松區,22.655523,120.337817,15,8029,0
 501218031,高雄果嶺自然公園,Kaohsiung Guoling Nature Park,鳥松區,22.663295,120.339024,31,8514,0
 501218032,仁美活動中心,Renmei Community Activity Center,鳥松區,22.653547,120.393914,16,13468,0
+501218033,夢裡森林公園停車場,Dreamwood Park Parking,鳥松區,22.670979,120.351299,20,10028,0
 501219001,永芳公園,Yong Fang Park,大寮區,22.607830,120.394590,14,13396,0
 501219002,慈惠醫院,Tsyr-Huey Mental Hospital,大寮區,22.638680,120.397510,19,13577,0
 501219003,捷運大寮站(1號出口),KRT Daliao Sta. (Exit 1),大寮區,22.620750,120.390700,75,12840,0
@@ -1381,6 +1384,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501219033,大發開封宮,Dafa Kaifeng Palace,大寮區,22.589500,120.411521,15,15538,0
 501219034,翁園社區活動中心,Wengyuan Community Activity Center,大寮區,22.623349,120.408176,20,14620,0
 501219036,溪寮國小,Xiliao Elementary School,大寮區,22.629709,120.420487,15,15879,0
+501219038,中興路中興十巷(西北側),"Zhongxing Rd. / Ln. 10, Zhongxing Rd. (NW)",大寮區,22.620426,120.383336,16,12088,0
 501220001,捷運青埔站(1號出口)東側,KRT Cingpu Sta. (Exit 1) East,橋頭區,22.744290,120.317880,18,14063,0
 501220002,橋頭地檢署,Ciaotou District Prosecutors Office,橋頭區,22.739080,120.304900,32,13061,0
 501220003,竹林公園,Zhulin Park,橋頭區,22.756290,120.305630,16,14914,0
