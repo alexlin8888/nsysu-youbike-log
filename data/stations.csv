@@ -1312,6 +1312,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501216074,鵬程鵬程東一路(西側),Pengcheng  / Pengcheng E.1st Rd.(W Side),岡山區,22.783168,120.293259,18,17559,0
 501216075,岡山公園西路三段,"Sec. 3, Gongyuan W. Rd.",岡山區,22.791977,120.284665,17,18413,0
 501216076,大遼大遼三路(東南側),Daliao Rd. / Daliao 3rd Rd. (SE Side),岡山區,22.776295,120.313927,22,17287,0
+501216077,阿公店溪三期景觀公園,Agongdian River Phase 3 Landscape Park,岡山區,22.802631,120.279018,15,19543,0
 501217001,興達港情人碼頭,Xingda Harbour Lover's Wharf,茄萣區,22.879020,120.211030,13,28548,0
 501217002,興達港立體停車場,Xingda Harbour Multistorey Car Park,茄萣區,22.871540,120.193910,10,28141,0
 501217004,茄萣海岸公園,Jiading Coast Park,茄萣區,22.908010,120.177040,15,32513,0
@@ -1387,6 +1388,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501219033,大發開封宮,Dafa Kaifeng Palace,大寮區,22.589500,120.411521,15,15538,0
 501219034,翁園社區活動中心,Wengyuan Community Activity Center,大寮區,22.623349,120.408176,20,14620,0
 501219036,溪寮國小,Xiliao Elementary School,大寮區,22.629709,120.420487,15,15879,0
+501219037,大寮自行車道,Daliao Bikeway,大寮區,22.612886,120.397759,16,13639,0
 501219038,中興路中興十巷(西北側),"Zhongxing Rd. / Ln. 10, Zhongxing Rd. (NW)",大寮區,22.620426,120.383336,16,12088,0
 501220001,捷運青埔站(1號出口)東側,KRT Cingpu Sta. (Exit 1) East,橋頭區,22.744290,120.317880,18,14063,0
 501220002,橋頭地檢署,Ciaotou District Prosecutors Office,橋頭區,22.739080,120.304900,32,13061,0
@@ -1487,11 +1489,13 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501224024,大社國小,Dashe Elementary School,路竹區,22.866582,120.265133,15,26607,0
 501224025,高雄秀傳紀念醫院,Kaohsiung Show Chwan Memorial Hospital,路竹區,22.833750,120.265415,17,22956,0
 501224026,北嶺社區活動中心,Beiling Community Activity Center,路竹區,22.821169,120.270446,22,21563,0
+501224027,路竹幼兒園,Luzhu Preschool,路竹區,22.848729,120.277983,16,24653,0
 501225001,阿蓮國中,Alian Junior High School,阿蓮區,22.885310,120.325660,14,29339,0
 501225002,阿蓮區公所,Alian District Office,阿蓮區,22.883050,120.327280,13,29128,0
 501225003,阿蓮國小,Alian Elementary School,阿蓮區,22.882780,120.330080,15,29163,0
 501225004,南蓮停車場,Nanlian Parking Lot,阿蓮區,22.879120,120.329760,10,28759,0
 501225005,萬福宮,Alian Central Rd Wanfu palace,阿蓮區,22.894207,120.296230,15,29842,0
+501225006,阿蓮區老人活動中心,Alian Senior Activity Center,阿蓮區,22.883057,120.334143,16,29290,0
 501226001,舊鐵橋生態公園,Dashu Wetlands Park,大樹區,22.664580,120.427200,15,17074,0
 501226002,舊鐵橋濕地公園,Old Railway Bridge & Wetlands Ecological Park,大樹區,22.662122,120.426808,15,16971,0
 501226003,九曲堂火車站(前站),Jiuqutang Train Station (Front station),大樹區,22.656790,120.420840,32,16245,0
