@@ -288,6 +288,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501203161,美都德勝街(西北側),Midu Desheng Street (northwest side),三民區,22.644616,120.288102,19,2991,1
 501203162,安寧站西路口,Anning & Station West Road,三民區,22.640403,120.301575,21,3950,1
 501203163,自立一漢中街口,Zili 1st Rd. & Hanzhong St. Intersection,三民區,22.647040,120.296745,16,3861,1
+501203164,河堤南河堤南路108巷口,Intersection of Hedi S. Rd. & Ln. 108,三民區,22.654850,120.311677,31,5617,0
 501204001,高雄國際會議中心,International Convention Center Kaohsiung,鹽埕區,22.626170,120.286240,25,2102,1
 501204002,鹽埕國中,Yanchen Junior High School,鹽埕區,22.622550,120.288000,36,2339,1
 501204003,捷運鹽埕埔站(1號出口),KRT Yanchengpu Sta. (Exit 1),鹽埕區,22.622900,120.283340,44,1866,1
@@ -536,6 +537,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501206188,凱旋中崙一路(東南側),Kaixuan Zhonglun 1st Rd. (Southeast Side),鳳山區,22.610019,120.352858,25,9140,0
 501206189,鳳學中山東路192巷口,Fengxue Rd. & Zhongshan E. Rd. Ln. 192,鳳山區,22.623940,120.379120,22,11637,0
 501206190,福安二錦田路口,Fu'an 2nd St. & Jintian Rd.,鳳山區,22.591264,120.333945,16,8061,0
+501206193,南華一紅毛港路口,Nanhua 1st Rd. / Hongmaogang Rd.,鳳山區,22.593217,120.345130,15,8982,0
 501207001,捷運生態園區站(1號出口),KRT Ecological District Sta. (Exit 1),左營區,22.676040,120.306310,44,6830,0
 501207002,微笑公園(文奇路側),Smile Park (Wenqi Rd.),左營區,22.674240,120.309360,17,6872,0
 501207003,博愛文奇路口南側,Bo'ai Wenqi Rd. Intersection (South),左營區,22.673160,120.304780,27,6481,0
@@ -1056,6 +1058,7 @@ sno,name_tw,name_en,district,lat,lng,capacity,dist_m,logged
 501210146,右昌教會,Youchang Church,楠梓區,22.725737,120.292557,20,11285,0
 501210148,三山街69巷口,"Ln. 69, Sanshan St",楠梓區,22.711640,120.286140,21,9608,0
 501210149,廣昌久昌街23巷口,"Guangchang & Ln. 23, Jiouchang St",楠梓區,22.708678,120.283520,25,9230,0
+501210150,藍田公園(大學十一街),Lantian Park (Daxue 11th St.),楠梓區,22.728910,120.287170,30,11509,0
 501211001,高雄科技大學旗津校區,NKUST Cijin Campus,旗津區,22.608250,120.272260,38,2220,1
 501211002,高雄市立旗津醫院(旗港路),Kaohsiung Municipal Cijin Hospital (Qigang Rd.),旗津區,22.590140,120.285190,15,4586,1
 501211003,中洲渡輪船站,Chungjon Ferry Station,旗津區,22.575610,120.298970,10,6681,0
